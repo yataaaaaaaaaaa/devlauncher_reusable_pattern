@@ -1,0 +1,25 @@
+[project]
+name = "devlauncher"
+version = "0.1.0"
+description = "Minimal reusable process launcher API for local development apps."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.urls]
+Homepage = "https://example.invalid/devlauncher"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/devlauncher"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src/devlauncher", "examples"]
